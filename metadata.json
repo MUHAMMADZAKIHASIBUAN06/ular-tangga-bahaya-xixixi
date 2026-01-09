@@ -1,0 +1,5 @@
+{
+  "name": "Tantangan Tangga (Challenge Ladders)",
+  "description": "A customized Snakes and Ladders game where every tile features a player-defined challenge that triggers upon landing.",
+  "requestFramePermissions": []
+}
